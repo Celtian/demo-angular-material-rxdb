@@ -1,0 +1,60 @@
+src/tailwind.css
+  s_872cb0398fb758::t_c6014d0067e81f 1-7
+src/app/not-found/not-found.component.ts
+  s_872cb0398fb758::t_57583a585304c7 11
+tailwind.config.js
+  s_872cb0398fb758::t_3996929ffc3e01 5
+src/app/post/post-edit/post-edit.component.ts
+  s_872cb0398fb758::t_57583a585304c7 54
+src/app/app.component.ts
+  s_872cb0398fb758::t_57583a585304c7 35
+package.json
+  s_872cb0398fb758::t_3996929ffc3e01 19
+  s_872cb0398fb758::t_f8156f7b0082f2 28-37,43-44,48-49,52-54,59-62,64-71,73,75-76
+  s_872cb0398fb758::t_556b95d4565493 84
+  s_872cb0398fb758::t_2911b32b0ea828 57
+  s_872cb0398fb758::t_6fbaa90d22b46d 78,81
+.lintstagedrc.json
+  s_872cb0398fb758::t_3996929ffc3e01 6
+AGENTS.md
+  s_872cb0398fb758::t_6fbaa90d22b46d 10
+  s_872cb0398fb758::t_3996929ffc3e01 15,113
+src/app/post/post-create/post-create.component.ts
+  s_872cb0398fb758::t_57583a585304c7 46
+.stylelintrc
+  s_872cb0398fb758::t_3996929ffc3e01 4,11-13,16,19-20,22
+  s_872cb0398fb758::t_565a2589e6d147 21
+angular.json
+  s_872cb0398fb758::t_c6014d0067e81f 57
+  s_872cb0398fb758::t_3996929ffc3e01 11,48,58
+.vscode/settings.json
+  s_872cb0398fb758::t_3996929ffc3e01 15,26
+src/app/post/post-list/post-list.component.ts
+  s_872cb0398fb758::t_57583a585304c7 59
+README.md
+  s_872cb0398fb758::t_c6014d0067e81f 6,19
+  s_872cb0398fb758::t_6fbaa90d22b46d 13
+  s_872cb0398fb758::t_44017e4aec4146 20-21
+src/app/post/post-detail/post-detail.component.ts
+  s_872cb0398fb758::t_57583a585304c7 47
+.postcssrc.json
+  s_872cb0398fb758::t_c6014d0067e81f 1-4
+.github/workflows/main.yml
+  s_872cb0398fb758::t_6fbaa90d22b46d 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "91f30d23230aa17ed7062a5e2be57b35fe9f240f",
+  "prompts": {},
+  "sessions": {
+    "s_872cb0398fb758": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a232be-18ef-7be3-ae70-53d57a647fec",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Celtian <dominik.hladik@seznam.cz>"
+    }
+  }
+}
