@@ -12,7 +12,7 @@
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  "[scss]": {
+  "[css]": {
     "editor.defaultFormatter": "stylelint.vscode-stylelint"
   },
   "[html]": {
@@ -23,7 +23,5 @@
   "files.encoding": "utf8",
   "prettier.endOfLine": "lf",
   "prettier.prettierPath": "./node_modules/prettier",
-  "css.validate": false,
-  "less.validate": false,
-  "scss.validate": false
+  "css.validate": false
 }

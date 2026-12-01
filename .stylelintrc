@@ -1,27 +1,25 @@
 {
   "extends": [
     "stylelint-config-standard",
-    "stylelint-config-tailwindcss",
-    "stylelint-config-standard-scss"
+    "stylelint-config-tailwindcss"
   ],
   "rules": {
     "no-empty-source": null,
-    "no-invalid-position-at-import-rule": [
-      true,
-      {
-        "ignoreAtRules": ["tailwind"]
-      }
-    ],
     "selector-pseudo-element-no-unknown": [
       true,
       {
-        "ignorePseudoElements": ["ng-deep"]
+        "ignorePseudoElements": [
+          "ng-deep"
+        ]
       }
     ],
-    "scss/at-rule-no-unknown": [
+    "at-rule-no-unknown": [
       true,
       {
-        "ignoreAtRules": ["tailwind"]
+        "ignoreAtRules": [
+          "config",
+          "utility"
+        ]
       }
     ]
   }

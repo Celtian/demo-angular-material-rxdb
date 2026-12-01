@@ -50,8 +50,8 @@ import { CustomConfirmDialog, CustomConfirmDialogService } from '../../shared/se
     PostDeleteDirective,
   ],
   templateUrl: './post-edit.component.html',
-  styleUrl: './post-edit.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { class: 'block container py-4 space-y-2' },
 })
 export class PostEditComponent implements OnInit, OnDestroy, CanComponentDeactivate {
   private breadcrumbsPortalService = inject(BreadcrumbsPortalService);

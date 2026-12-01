@@ -31,8 +31,8 @@ import { VERSION_INFO } from './version';
     PortalModule,
   ],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { class: 'flex flex-col min-h-screen' },
   hostDirectives: [NgxAppVersionDirective, SeoDirective],
 })
 export class AppComponent implements OnInit {

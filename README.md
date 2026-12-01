@@ -3,18 +3,21 @@
 ## 🗎 Description
 
 - Standards: HTML5, CSS3
-- Components: Angular 20, Angular Material, Tailwind CSS, RxDB
+- Components: Angular 22, Angular Material, Tailwind CSS 4, RxDB
 - Software: Visual Studio Code
 - See [Humans.txt](https://celtian.github.io/demo-angular-material-rxdb/humans.txt)
 - Deployed [here](https://celtian.github.io/demo-angular-material-rxdb/)
 
 ## 🛠️ Instalation
 
-Definitelly works with Node `v24.0.2` & Bun `1.3.14`
+Use Node `>=24 <26` and Bun `1.4.5`.
 
 ```
 bun install
 ```
+
+Tailwind CSS is configured through `src/tailwind.css`, `tailwind.config.js`, and
+`.postcssrc.json`. Component layout uses Tailwind utility classes in component `host` metadata.
 
 _Consider to install vscode with recommended extensions in `.vscode/extensions.json` before you start_
 

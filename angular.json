@@ -8,7 +8,7 @@
       "schematics": {
         "@schematics/angular:component": {
           "changeDetection": "OnPush",
-          "style": "scss",
+          "style": "css",
           "skipTests": true
         },
         "@schematics/angular:application": {
@@ -45,7 +45,7 @@
               "src/polyfills.ts"
             ],
             "tsConfig": "tsconfig.app.json",
-            "inlineStyleLanguage": "scss",
+            "inlineStyleLanguage": "css",
             "assets": [
               "src/favicon.ico",
               "src/assets",
@@ -54,7 +54,8 @@
             ],
             "styles": [
               "@angular/material/prebuilt-themes/indigo-pink.css",
-              "src/styles.scss"
+              "src/tailwind.css",
+              "src/styles.css"
             ],
             "scripts": [],
             "allowedCommonJsDependencies": [

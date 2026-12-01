@@ -7,12 +7,12 @@ This file applies to the entire repository.
 This repository is a standalone Angular 22 application demonstrating Angular Material CRUD flows backed by a
 browser-local RxDB database.
 
-- Use Node `>=24 <26` and Bun `1.3.14`.
+- Use Node `>=24 <26` and Bun `1.4.5`.
 - Use Bun for dependency management and repository scripts.
 - The application uses standalone components, zoneless change detection, and `ChangeDetectionStrategy.OnPush`.
 - Routes lazy-load components and preserve list state in router query parameters.
 - RxDB uses Dexie storage and owns the local `posts` collection.
-- UI code uses Angular Material, component SCSS, and Tailwind CSS.
+- UI code uses Angular Material, component CSS, and Tailwind CSS.
 - Translations live in `src/assets/i18n/en.json` and `src/assets/i18n/cs.json`.
 
 Do not modify generated output under `dist/`. The `postinstall` script generates `src/app/version.ts`; do not
@@ -110,5 +110,5 @@ If a full check cannot be run, report exactly which checks were run and which re
 
 - Unit tests use Vitest through the Angular build system.
 - Add or update focused `*.spec.ts` coverage when behavior changes.
-- Run `bun run lint:styles` after SCSS changes when a full lint run is not otherwise needed.
+- Run `bun run lint:styles` after CSS changes when a full lint run is not otherwise needed.
 - Do not weaken lint, accessibility, TypeScript strictness, test settings, or build budgets to make a change pass.

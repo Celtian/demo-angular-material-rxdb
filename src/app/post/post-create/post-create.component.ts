@@ -42,8 +42,8 @@ import { CustomConfirmDialog, CustomConfirmDialogService } from '../../shared/se
     LocalizeRouterModule,
   ],
   templateUrl: './post-create.component.html',
-  styleUrl: './post-create.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { class: 'block container py-4 space-y-2' },
 })
 export class PostCreateComponent implements OnDestroy, OnInit, CanComponentDeactivate {
   private fb = inject(FormBuilder);

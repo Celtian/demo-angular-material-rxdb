@@ -55,8 +55,8 @@ import { RxdbProvider } from '../../shared/services/db.service';
     PostDeleteDirective,
   ],
   templateUrl: './post-list.component.html',
-  styleUrl: './post-list.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { class: 'block container py-4 space-y-2' },
 })
 export class PostListComponent implements OnInit, OnDestroy {
   private apiService = inject<ApiService<PostDto>>(ApiService);

@@ -7,7 +7,7 @@ import { TranslateModule } from '@ngx-translate/core';
   selector: 'app-not-found',
   imports: [MatCardModule, MatIconModule, TranslateModule],
   templateUrl: './not-found.component.html',
-  styleUrl: './not-found.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { class: 'block container py-4' },
 })
 export class NotFoundComponent {}

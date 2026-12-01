@@ -43,8 +43,8 @@ import { BreadcrumbsPortalService } from '../../shared/services/breadcrumbs-port
     PostDeleteDirective,
   ],
   templateUrl: './post-detail.component.html',
-  styleUrl: './post-detail.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { class: 'block container py-4 space-y-2' },
 })
 export class PostDetailComponent implements OnInit, OnDestroy {
   private breadcrumbsPortalService = inject(BreadcrumbsPortalService);
